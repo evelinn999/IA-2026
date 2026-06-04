@@ -1,0 +1,32 @@
+Misión 2: El Rescate Emocional (Superando el Pasado)
+
+Objetivo: Entender cuánta energía nueva se necesita para revertir una
+memoria negativa acumulada.
+
+Día 1: Te enfermas. Evento = -6.
+
+Día 2: Te regañan en el trabajo. Evento = -4.
+
+Día 3: Tienes una cita médica de rutina. Evento = 0.
+
+Tu Tarea: ¿De qué magnitud tiene que ser el "Evento" del Día 4 para que
+tu Estado Final de ese día logre ser positivo (mayor a cero)?
+
+                                        PROCEDIMIENTO
+
+Para resolver esto, primero debemos calcular el estado acumulado hasta 
+el Día 3 para saber qué tan "profundo" es el bache emocional.
+
+Día 1: $-6 + (0.5 \times 0) = \mathbf{-6}$
+Día 2: $-4 + (0.5 \times -6) = -4 - 3 = \mathbf{-7}$
+Día 3: $0 + (0.5 \times -7) = \mathbf{-3.5}$
+
+Tu Tarea: ¿De qué magnitud debe ser el evento del Día 4 ($x_4$) para que el estado sea mayor a cero ($h_4 > 0$)?
+
+Cálculo:La fórmula para el Día 4 es: 
+$x_4 + (0.5 \times -3.5) > 0
+$$x_4 - 1.75 > 0
+$$x_4 > 1.75$
+
+Respuesta: El evento del Día 4 tiene que ser mayor a +1.75. Cualquier estímulo positivo por encima de ese valor logrará que el estado final
+del día sea positivo, superando la carga negativa acumulada de los días anteriores.

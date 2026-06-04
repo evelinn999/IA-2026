@@ -1,0 +1,9 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Ignorar el modelo pesado y el zip del Proyecto 4
+*.gguf
+*.zip

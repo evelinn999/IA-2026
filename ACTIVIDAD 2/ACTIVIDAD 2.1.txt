@@ -1,0 +1,44 @@
+
+Actividad 2.1: Mapeo de Variables
+
+1 1. El Acertijo: El Guardián del Tiempo
+════════════════════════════════════════
+
+  Lee atentamente las siguientes líneas. Cada estrofa describe un
+  componente matemático exacto de una celda recurrente básica. ¿Puedes
+  identificar a qué variable, matriz o función se refiere cada una antes
+  de leer la disección?
+
+        Soy la novedad pura, el pulso del instante, la matriz de
+        características que el mundo me da en este segundo.
+
+        Pero soy ciego sin mi compañero, el fantasma del pasado,
+        que trae consigo el resumen de todo lo que hemos vivido
+        hasta ayer.
+
+        Para unirnos, cruzamos por peajes inmutables, barreras que
+        multiplican nuestra importancia y deciden qué tanto
+        valemos.
+
+        Juntos, sumados a un pequeño desvío inevitable, chocamos
+        contra un muro curvo que nos comprime entre el -1 y el 1,
+        evitando que nuestra energía explote hacia el infinito.
+
+        Al salir de esa curva, nazco yo, una nueva identidad.  Soy
+        tu estado actual, la respuesta de hoy, y estoy listo para
+        ser el fantasma de tu mañana.
+
+
+----------------------------------------- RESPUESTA ---------------------------------------------------------------------------------------------------------------
+
+Aquí asociamos la lírica con la ecuación $h_t = \tanh(W_{hx} x_t + W_{hh} h_{t-1} + b)$:
+
+$x_t$: "Soy la novedad pura, el pulso del instante, la matriz de características que el mundo me da en este segundo."
+$h_{t-1}$: "El fantasma del pasado, que trae consigo el resumen de todo lo que hemos vivido hasta ayer."
+$W_{hx}, W_{hh}$: "Cruzamos por peajes inmutables, barreras que multiplican nuestra importancia y deciden qué tanto valemos."
+$b$: "Sumados a un pequeño desvío inevitable."
+$\tanh$: "Chocamos contra un muro curvo que nos comprime entre el -1 y el 1, evitando que nuestra energía explote hacia el infinito."
+$h_t$: "Nazco yo, una nueva identidad. Soy tu estado actual, la respuesta de hoy, y estoy listo para ser el fantasma de tu mañana."
+
+
+

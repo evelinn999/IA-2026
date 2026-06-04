@@ -1,0 +1,15 @@
+2.3 Actividad 2.3: La Estrofa Perdida (Pensamiento Lateral)
+───────────────────────────────────────────────────────────
+
+  En el poema original, el vector de sesgo (bias) $b$ apenas se menciona
+  como "un pequeño desvío inevitable". Sabiendo que en álgebra lineal el
+  sesgo permite desplazar la función de activación para evitar que pase
+  rígidamente por el origen, **redacta una estrofa corta** (manteniendo
+  el tono literario del acertijo) que describa de manera exclusiva la
+  función y utilidad del parámetro $b$.
+
+  ------------------------------ RESPUESTA ------------------------------------
+
+  "Soy el susurro constante, el matiz que inclina la balanza sin depender de 
+  lo que viene o lo que fue; desplazo el camino de la curva para que la verdad
+  no siempre nazca en el vacío del centro."

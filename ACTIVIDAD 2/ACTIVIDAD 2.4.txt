@@ -1,0 +1,24 @@
+2.4 Actividad 2.4: El Límite del Muro Curvo (Análisis de Saturación)
+────────────────────────────────────────────────────────────────────
+
+  El acertijo menciona que el muro curvo ($\tanh$) evita que "nuestra
+  energía explote hacia el infinito".
+  1. Grafica mentalmente o en papel la función $f(z) = \tanh(z)$ y su
+     derivada $f'(z) = 1 - \tanh^2(z)$.
+  2. Si los valores de entrada y los pesos crecen descontroladamente y
+     el resultado de la suma lineal es $z = 500$, la salida del muro
+     curvo será casi exactamente $1$. ¿Qué le sucede a la derivada
+     $f'(500)$ en ese punto?
+  3. Explica brevemente por qué este fenómeno (conocido como saturación)
+     es catastrófico para el aprendizaje de la red.
+
+-------------------------------- RESPUESTA -----------------------------------------------
+
+Derivada: $f'(z) = 1 - \tanh^2(z)$.
+
+Si $z = 500$: $\tanh(500) \approx 1$. Entonces, $f'(500) = 1 - (1)^2 = 0$.
+
+Explicación: Cuando la derivada es cero, el gradiente se anula. Esto significa 
+que durante el entrenamiento, los pesos dejan de actualizarse porque 
+el "castigo" no puede fluir a través de un muro cuya pendiente es plana. 
+La red deja de aprender; es el problema del Gradiente Desvaneciente.

@@ -1,0 +1,34 @@
+
+
+                            Reporte de Práctica Cero: Análisis Crítico
+
+
+1. Sobre la Estacionariedad de la Serie de Tiempo
+Respuesta: No, la serie de tiempo no es estacionaria.
+
+¿Por qué?: Al observar la gráfica, se aprecia una tendencia ascendente clara (la media aumenta con el tiempo, pasando de aproximadamente 10 a 50).
+ Además, si comparamos segmentos de la gráfica, la media no es constante.
+
+Importancia Crítica: 
+
+- La mayoría de los modelos de Deep Learning (como las RNN o LSTM) asumen que los datos están normalizados o que sus propiedades estadísticas son consistentes. Si entrenas una red con datos no estacionarios:
+- El modelo tendrá dificultades para converger.
+- Las predicciones futuras serán erróneas porque la red intentará seguir una tendencia que podría no repetirse o que podría saturar las funciones de activación (como la ReLU o Sigmoid).
+
+Solución técnica: Se requeriría aplicar una diferenciación o remover la tendencia (detrending) antes del entrenamiento.
+
+2. Factores Físicos y Outliers en el Escenario B (Soldadura/Estrés)
+
+Si instrumentáramos una estructura metálica sometida a soldadura, los "picos" atípicos (outliers) no serían errores matemáticos, sino fenómenos físicos reales o interferencias:
+
+- Ruido Electromagnético (EMI): Las máquinas de soldar (especialmente las de arco eléctrico) generan campos electromagnéticos masivos que inducen corrientes parásitas en los cables de los sensores (termopares), creando picos de voltaje falsos.
+- Gradientes Térmicos Bruscos: El contacto directo del electrodo cerca del sensor puede generar un incremento de temperatura que no representa el estado general de la pieza, sino un punto de calor extremo momentáneo.
+- Vibración y Falsos Contactos: El estrés mecánico puede aflojar las conexiones del hardware de adquisición, provocando que la señal "baile" o salte a valores máximos (ruido de fondo o circuito abierto).
+
+Inercia del Sensor: Si el sensor no tiene la frecuencia de muestreo adecuada, puede perder la curva real y registrar solo picos de aliasing.
+
+3. Riesgos de omitir el EDA y conectar Datos Crudos
+
+- Garbage In, Garbage Out (Basura entra, Basura sale): La red neuronal "memorizará" las anomalías (como los valores nulos o picos de ruido) como si fueran comportamientos normales del sistema. Esto resulta en un modelo poco confiable en condiciones reales.
+- Sesgo de Entrenamiento: Si hay valores nulos (NaN) que no se limpian o imputan, el entrenamiento fallará técnicamente (devolverá errores de pérdida NaN) o ignorará periodos de tiempo críticos donde ocurrieron fallas importantes.
+- Inestabilidad Numérica: Los outliers extremos (por ejemplo, un valor de 120 frente a una media de 30) desequilibran los pesos de la red durante el proceso de backpropagation. Esto hace que los gradientes exploten o se desvanezcan, haciendo que el modelo sea imposible de optimizar

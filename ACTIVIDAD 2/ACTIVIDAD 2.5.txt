@@ -1,0 +1,24 @@
+
+2.5 Actividad 2.5: El Eco del Castigo (Trazo del Gradiente)
+───────────────────────────────────────────────────────────
+
+  El aprendizaje en una RNN se realiza propagando el error hacia atrás
+  en el tiempo (BPTT). Supón que la red cometió un error en su
+  "respuesta de hoy" ($h_t$). Para corregirlo, la red debe enviar una
+  señal de castigo hacia atrás para ajustar los pesos.  Siguiendo la
+  narrativa del acertijo: Describe qué "peajes" y "muros" debe atravesar
+  el error en reversa para llegar desde $h_t$ y poder modificar la
+  percepción del "fantasma del pasado" ($h_{t-1}$). ¿Qué operación
+  matemática del cálculo diferencial representa este viaje en reversa?
+
+------------------------------ RESPUESTA ----------------------------
+
+Para llegar a $h_{t-1}$, el error debe:
+
+Atravesar en reversa el muro curvo ($\tanh$), multiplicándose por su derivada.
+
+Cruzar el peaje ($W_{hh}$), donde la operación matemática es la multiplicación por 
+la matriz transpuesta $W_{hh}^T$.
+
+Operación: Se representa mediante la Regla de la Cadena del cálculo diferencial aplicada 
+en el algoritmo de Backpropagation Through Time (BPTT).

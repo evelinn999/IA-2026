@@ -1,0 +1,36 @@
+
+2.2 Actividades de Comprensión (Para el Alumno)
+Actividad 2.2: El Análisis de Dimensionalidad (El tamaño de los peajes)
+───────────────────────────────────────────────────────────────────────────
+
+  Supón que estás diseñando esta red para procesar secuencias de
+  datos. Si la "novedad pura" ($x_t$) es un vector de entrada con
+  características de dimensión $\mathbb{R}^{20}$ y decides que el
+  "fantasma del pasado" ($h_{t-1}$) requiere una capacidad de memoria
+  representada en un espacio oculto de dimensión $\mathbb{R}^{64}$.
+
+  Calcula y justifica matemáticamente:
+  1. Las dimensiones exactas requeridas para la matriz $W_{hx}$.
+  2. Las dimensiones exactas requeridas para la matriz recurrente
+     $W_{hh}$.
+  3. La dimensión final del vector resultante $h_t$.
+
+
+
+  -------------------------------------- RESPUESTA ----------------------------------------------
+                                Análisis de Dimensionalidad
+
+Para que la suma de matrices sea posible, las dimensiones deben ser consistentes.
+
+1. Matriz $W_{hx}$: Debe transformar la entrada de dimensión 20 al espacio oculto de 64.
+
+Dimensión: $64 \times 20$
+Justificación: Multiplica a $x_t (20 \times 1)$, resultando en un vector $(64 \times 1)$.
+
+2. Matriz $W_{hh}$: Debe transformar el estado anterior (64) de vuelta al espacio oculto (64).
+
+Dimensión: $64 \times 64$
+Justificación: Multiplica a $h_{t-1} (64 \times 1)$, manteniendo la consistencia para la suma.
+
+3. Dimensión final de $h_t$:
+Dimensión: $64$ (vector columna de $64 \times 1$).
